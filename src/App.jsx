@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 
 import MusicPlayer from "./components/MusicPlayer";
 import ScrollToTop from "./components/ScrollToTop";
@@ -13,12 +13,11 @@ import GiftBox from "./pages/GiftBox";
 import Fireworks from "./pages/Fireworks";
 import Surprise from "./pages/Surprise";
 
-
 import "./App.css";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <ScrollToTop />
 
       <div className="app">
@@ -32,11 +31,10 @@ export default function App() {
           <Route path="/gift" element={<GiftBox />} />
           <Route path="/fireworks" element={<Fireworks />} />
           <Route path="/surprise" element={<Surprise />} />
-          
         </Routes>
 
         <Footer />
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
